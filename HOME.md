@@ -1,19 +1,14 @@
-기획 발표 피드백
-- 일주일간 하기엔 요구사항이 너무 많음 -> 핵심기능 중점으로 줄임
-- 핵심기능 중점으로 상세히 구현
+# 📅 JaDoo Calendar Wiki :)
+JaDoo Calendar 프로젝트 진행 과정에 대한 기록입니다.
 
-이경엽 : 달력 무한 스크롤 구현
-차유림 : 커스텀 Select box 키보드 이벤트 구현
-조현정 : drag and drop 기능 구현
+## 🍒 Team JaDoo
+|팀장|팀원|팀원|
+|---|---|---|
+|[조현정](https://github.com/HyunJungC-Dev)|[이경엽](https://github.com/kyupkyup)|[차유림](https://github.com/chacha912)|
 
-이경엽
-완료 : 캘린더 날짜 랜더링 함수 완성
-해결해야하는 부분 : 일요일, 토요일 색 다르게 랜더링, 스크롤 시 함수 호출
+## Daily Scrum
++ 매일 그 날 한 일과 앞으로 해결해야할 부분들의 의견을 나눈 기록
 
-차유림
-완료 : 프로젝트 세팅, 달력 마크업, 스크롤 디자인 커스텀, 반응형 너비 지정
-해결해야하는 부분 : 아이템 마크업 & CSS. 카테고리 CSS 
-
-조현정
-완료 : mouse 이벤트와 drag and drop api 차이 조사, mousemove 이벤트로 html 요소 드래그 기능
-해결해야하는 부분 : mousemove 이벤트와 mouseover, mouseup 이벤트 충돌 해결
+|Day01|Day02|Day03|Day04|Day05|
+|---|---|---|---|---|
+|[210621]()|[210622]()|[210623]()|[210624]()|[210625]()|
