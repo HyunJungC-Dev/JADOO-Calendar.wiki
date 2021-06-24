@@ -6,7 +6,7 @@ JaDoo Calendar 프로젝트 진행 과정에 대한 기록입니다.
 |---|---|---|
 |[조현정](https://github.com/HyunJungC-Dev)|[이경엽](https://github.com/kyupkyup)|[차유림](https://github.com/chacha912)|
 
-## Daily Scrum
+## 데일리 스크럼
 + 매일 그 날 한 일과 앞으로 해결해야할 부분들의 의견을 나눈 기록
 
 |Day01|Day02|Day03|Day04|Day05|
