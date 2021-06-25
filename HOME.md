@@ -1,6 +1,9 @@
 # 📅 JaDoo Calendar Wiki :)
 JaDoo Calendar 프로젝트 진행 과정에 대한 기록입니다.
 
+[프로젝트 페이지](https://hyunjungc-dev.github.io/JADOO-Calendar/)
+[시연 영상](https://www.youtube.com/watch?v=tlWO8ZRHJQw)
+
 ## 🍒 Team JaDoo
 |팀장|팀원|팀원|
 |---|---|---|
