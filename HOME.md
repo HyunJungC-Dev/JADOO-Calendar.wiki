@@ -14,4 +14,4 @@ JaDoo Calendar 프로젝트 진행 과정에 대한 기록입니다.
 
 |Day01|Day02|Day03|Day04|Day05|
 |---|---|---|---|---|
-|[210621(MON)]()|[210622(THU)]()|[210623(WED)]()|[210624(THU)]()|[210625(FRI)]()|
+|[210621(MON)](https://github.com/HyunJungC-Dev/JADOO-Calendar/wiki/%5B21-06-21%5D-Day01-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[210622(THU)]()|[210623(WED)]()|[210624(THU)]()|[210625(FRI)]()|
